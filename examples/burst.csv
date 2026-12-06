@@ -1,0 +1,10 @@
+arrival,tenant,job,duration
+0,batch,b1,10
+0,batch,b2,10
+0,batch,b3,10
+0,batch,b4,10
+0,batch,b5,10
+0,batch,b6,10
+1,interactive,i1,2
+1,interactive,i2,2
+3,operational,o1,4
